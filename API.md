@@ -1,1 +1,1 @@
-petfinder key 2933122e170793b4d4b60358e67ecb65
+http://api.petfinder.com/shelter.find?key=2933122e170793b4d4b60358e67ecb65&location=78723&format=json
