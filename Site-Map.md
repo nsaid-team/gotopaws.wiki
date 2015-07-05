@@ -14,7 +14,9 @@ Home Page:
 * 	Pets
 
 About Page:
+
  	Group name
+
  	Group member info:
 *  		name
 *  		photo
@@ -23,6 +25,7 @@ About Page:
 *  		no. of commits
 *  		no. of issues
 *  		no. of unit tests
+
  	stats:
 *  		total no. of commits
 *  		total no. of issues
@@ -31,11 +34,13 @@ About Page:
 *  		a link to the GitHub Issue Tracker
 *  		a link to the GitHub Repo
 * 		a link to the GitHub Wiki
- 	data:
+ 
+	data:
 *  		links to the data sources
 *  		description of how each was scraped
 
 Shelters Page:
+
  	List of Shelters sortable by:
 *  		Name
 *  		Location
@@ -48,9 +53,11 @@ Shelters Page:
 *  		Email
 
 Cities Page:
+
  	List of Cities sortable by:
 *  		Name
 *  		State
+
  	Cities:
 *  		Name
 *  		State
@@ -60,12 +67,14 @@ Cities Page:
 *  		List of Dog Parks
 
 Pets Page:
+
 	List of Pets sortable by:
 *  		Name
 * 		Breed
 *  		Age
 * 		Location
- 	Pets:
+ 
+	Pets:
 *  		Name
 *  		Photo
 *  		Breed
