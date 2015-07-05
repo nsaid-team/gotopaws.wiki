@@ -1,10 +1,15 @@
 Site Map for our project. It shows what pages we will have and what information goes in those pages.
 
 **Nav Bar:**
+
 ___Home
+
 ___About
+
 ___Shelters
+
 ___Cities
+
 ___Pets
 
 **Home Page:**
