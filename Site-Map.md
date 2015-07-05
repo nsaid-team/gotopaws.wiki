@@ -1,23 +1,23 @@
 Site Map for our project. It shows what pages we will have and what information goes in those pages.
 
-Nav Bar:
+**Nav Bar:**
 * 	Home
 *  	About
 *  	Shelters
 *  	Cities
 * 	Pets
 
-Home Page:
+**Home Page:**
 * 	About
 * 	Shelters
 * 	Cities
 * 	Pets
 
-About Page:
+**About Page:**
 
- 	Group name
+Group name
 
- 	Group member info:
+Group member info:
 *  		name
 *  		photo
 *  		bio
@@ -26,7 +26,7 @@ About Page:
 *  		no. of issues
 *  		no. of unit tests
 
- 	stats:
+stats:
 *  		total no. of commits
 *  		total no. of issues
 *  		total no. of unit tests
@@ -35,16 +35,17 @@ About Page:
 *  		a link to the GitHub Repo
 * 		a link to the GitHub Wiki
  
-	data:
+data:
 *  		links to the data sources
 *  		description of how each was scraped
 
-Shelters Page:
+**Shelters Page:**
 
- 	List of Shelters sortable by:
+List of Shelters sortable by:
 *  		Name
 *  		Location
- 	Shelters:
+
+Shelters:
 *  		Name
 *  		Address
 *  		City
@@ -52,13 +53,13 @@ Shelters Page:
 *  		Phone/Fax
 *  		Email
 
-Cities Page:
+**Cities Page:**
 
- 	List of Cities sortable by:
+List of Cities sortable by:
 *  		Name
 *  		State
 
- 	Cities:
+Cities:
 *  		Name
 *  		State
 *  		List of Shelters
@@ -66,15 +67,15 @@ Cities Page:
 *  		List of Vets
 *  		List of Dog Parks
 
-Pets Page:
+**Pets Page:**
 
-	List of Pets sortable by:
+List of Pets sortable by:
 *  		Name
 * 		Breed
 *  		Age
 * 		Location
- 
-	Pets:
+
+Pets:
 *  		Name
 *  		Photo
 *  		Breed
