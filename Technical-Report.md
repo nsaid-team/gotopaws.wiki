@@ -25,12 +25,20 @@ Case #3: Oscar is a new transplant to Houston after receiving a job offer there.
 
 ### RESTful API
 
+We used Apiary to create an API mock and document:
+
 http://docs.gotopaws1.apiary.io/#
 
-DB Models
+Apiary features GitHub integration, 
+
+### DB Models
 
 # Tests
 
 unit tests of the models
 
-Other
+# Platform
+
+### Rackspace
+
+We used the rackspace open cloud platform (http://www.rackspace.com/cloud) yadda yadda, installation, securing, etc... Namecheap dns
