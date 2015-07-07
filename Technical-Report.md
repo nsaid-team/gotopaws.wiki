@@ -60,6 +60,12 @@ Pets represents a table containing:
 - city (a foreign key for the Cities table)
 - pic_url, a max lenght 500 CharField django.db.models.Model object
 
+###HTML
+We mixed and matched templates using Bootstrap-3.3.5-dist (www.getBootstrap.com). The nav-bar is copied statically across each file we make. Currently, all of our links are static references to other html pages. The pictures all live in an img folder and are referenced statically by relative locations. If the html files or the img files move, the website will break. We will later implemtent dynamic loading of all assets.
+
+###JavaScript
+We are using AngularJS to serve dynamic content to our front end. It is currently not doing anything. We are using the {% verbatim %} {% endverbatim %} tags to prevent django from running our AngularJS expressions as its own. jQuery is also included with Bootstrap, but we aren't using it.
+
 # Tests
 
 unit tests of the models
