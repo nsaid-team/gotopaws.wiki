@@ -1,12 +1,12 @@
 Welcome to the gotopaws wiki!
 
-Dev VM IP Address: 104.130.175.34
+### Dev VM
+IP: 104.130.175.34
+URL: gotopaws.co, gotopaws.me
 
-Dev VM URL: gotopaws.co
-
-Test VM IP: 104.130.13.110
-
-Test VM URL: gotopaws.me
+### Test VM
+IP: 104.130.13.110
+URL: gotopaws.me
 
 To login with your public key: ssh -i .ssh/id_rsa nsaid@Insert.VM.IP.Here
 
