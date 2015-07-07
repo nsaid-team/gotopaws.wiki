@@ -1,6 +1,6 @@
-# Title
+# Team NSAID
 
-NSAID is Nelma Perera, Sam Morris, Alex Adams, Ian Smith, and Daniela Reyes
+Team NSAID is Nelma Perera, Sam Morris, Alex Adams, Ian Smith, and Daniela Reyes
 
 # Introduction
 
