@@ -8,4 +8,4 @@ Saturday 7/4/15, 5 of us, 12-7, and then some -> 7
 
 Sunday 7/5/15 4 of us 12-4pm, 2 of us 9-5am -> 14
 
-Monday 7/6/15 4 of us 3-12
+Monday 7/6/15 4 of us 3pm-1am
