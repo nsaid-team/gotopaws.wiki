@@ -25,13 +25,40 @@ Case #3: Oscar is a new transplant to Houston after receiving a job offer there.
 
 ### RESTful API
 
-We used Apiary to create an API mock and document:
+We used Apiary to create an API mock and document. Our api documentation is available at (http://docs.gotopaws1.apiary.io/). The API mock server is available at (http://private-300ca-nsaid.apiary-mock.com/) serving mock json responses.
 
-http://docs.gotopaws1.apiary.io/#
+Apiary features GitHub integration, instant API mock, generated documentation, integrated code samples, debugging and automated testing.
 
-Apiary features GitHub integration, 
+Our api features calls that allow outside services to access the data in the json format. Data models used in the gotopaws project include Pets, Shelters, and Cities. All are accessible through the api.
+
+http://private-300ca-nsaid.apiary-mock.com/pets/
+
+Returns a json object including a list of pet dictionaries, including the petsid, name, age, size, breed, shelter, city, and pic_url key/value pairs.
+
+http://private-300ca-nsaid.apiary-mock.com/shelters/
+
+Returns a json object including a list of shelter dictionaries, including the id, name, address1, city, state, phone, email, and pets key/value pairs.
+
+http://private-300ca-nsaid.apiary-mock.com/cities/
+
+Returns a json object including a list of city dictionaries, including the name, state, country, shelters, pets, and vet_url key/value pairs.
 
 ### DB Models
+
+Our database models can be viewed in UML form at the (https://github.com/nsaid-team/gotopaws/blob/dev-branch/UML.pdf) location.
+
+The data models used for this project are Pets, Shelters, and Models.
+
+Pets represents a table containing:
+
+- petsid (a primary key)
+- name, a max lenght 100 CharField django.db.models.Model object
+- age,a max lenght 20 CharField django.db.models.Model object
+- size, a max lenght 20 CharField django.db.models.Model object
+- breed, a max lenght 100 CharField django.db.models.Model object
+- shelter, a max lenght 100 CharField django.db.models.Model object
+- city (a foreign key for the Cities table)
+- pic_url, a max lenght 500 CharField django.db.models.Model object
 
 # Tests
 
@@ -39,6 +66,4 @@ unit tests of the models
 
 # Platform
 
-### Rackspace
-
-We used the rackspace open cloud platform (http://www.rackspace.com/cloud) to host our website on a URL provided by namecheap (https://www.namecheap.com). For server installation and setup we used a presentation by Everett, a rackspace employee (http://everett-toews.github.io/rackspace-developer-doubleplusgood/presentation/#/). Our rackspace VM utilizes Django to create the framework for our website and to link URLs to html pages (https://www.djangoproject.com). 
+We used the rackspace open cloud platform (http://www.rackspace.com/cloud) to host our website on a URL provided by namecheap (https://www.namecheap.com). For server installation and setup we used a presentation by Everett, a rackspace employee (http://everett-toews.github.io/rackspace-developer-doubleplusgood/presentation/#/). Our rackspace VM utilizes Django to create the framework for our website and to link URLs to html pages (https://www.djangoproject.com).
