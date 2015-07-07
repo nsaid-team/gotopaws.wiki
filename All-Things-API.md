@@ -16,3 +16,9 @@ YWSID
 Key     Y8oEk4_tEQD_vJIEgXj3Gg
 
 I wasn't able to grab these with just a rest call in a browser on account of oauth, so I created a short python script, dataset_creator.py, to rely on python modules to do it for me.
+
+**GotoPaws**
+
+API Documentation: http://docs.gotopaws1.apiary.io/#
+
+API Blueprint Editor: https://app.apiary.io/gotopaws1/editor 
