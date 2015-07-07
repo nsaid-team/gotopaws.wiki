@@ -3,7 +3,7 @@ https://nsaid.slack.com
 
 **Alexander Adams**
 alexanderadams
-MWF after class, T until 6, Th after 3(for the next 2 weeks), Weekends
+MWF after class, T until 6, Th, Weekends
 
 **Sam Morris**
 sfmorris
