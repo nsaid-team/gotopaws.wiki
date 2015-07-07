@@ -21,9 +21,12 @@ Case #2: Winston uses GotoPaws to find a cat in a local shelter. He adopts a Sia
 
 Case #3: Oscar is a new transplant to Houston after receiving a job offer there. He is renting a new house with a big yard, and is enjoying his new but unfamiliar city. He's also very active and is looking for a dog to be his jogging partner. While he's not particular about breed or age, his lease on his house has a weight limit on pets and he really wants a dog that's no couch potato. Using GotoPaws, he's able to find a medium weight dog, Charlie, at a local shelter as well as a nearby dog park. He's not sure that Charlie's the dog for him, but when he goes to meet Charlie and her foster at the dog park Charlie runs around it like a mad woman. Oscar is super excited to know that she's as high energy as him and they go back to the shelter to sign adoption papers.
 
-# Design
+## Design
 
-RESTful API
+### RESTful API
+
+http://docs.gotopaws1.apiary.io/#
+
 DB Models
 
 # Tests
