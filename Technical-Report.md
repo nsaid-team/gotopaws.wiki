@@ -78,11 +78,13 @@ Cities represents a table containing:
 - country, a max length 100 CharField django.db.models.Model object
 - vet_url, a max length 500 CharField django.db.models.Model object
 
+TODO: the cities have yet-to-be-implemented lists of vets, dog parks, and groomers. Proof of concept data for these fields has been gathered from api.yelp.com and is currently in github at (https://github.com/nsaid-team/gotopaws/blob/dev-branch/scratch/sfmorris/city_dataset.json).
+
 ###HTML
-We mixed and matched templates using Bootstrap-3.3.5-dist (www.getBootstrap.com). The nav-bar is copied statically across each file we make. Currently, all of our links are static references to other html pages. The pictures all live in an img folder and are referenced statically by relative locations. If the html files or the img files move, the website will break. We will later implemtent dynamic loading of all assets.
+We mixed and matched templates using Bootstrap-3.3.5-dist (www.getBootstrap.com). The nav-bar is copied statically across each file we make. For phase 1, all of our links are static references to other html pages. The pictures all live in an img folder and are referenced statically by relative locations. If the html files or the img files move, the website will break so this implementation will change after phase 1 with implementation of dynamic loading of all assets.
 
 ###JavaScript
-We are using AngularJS to serve dynamic content to our front end. It is currently not doing anything. We are using the {% verbatim %} {% endverbatim %} tags to prevent django from running our AngularJS expressions as its own. jQuery is also included with Bootstrap, but we aren't using it.
+We are using AngularJS to serve dynamic content to our front end. After numerous attempts at getting it working in phase 1, it is currently not stuffing json objects in to the html pages. We are using the {% verbatim %} {% endverbatim %} tags to prevent django from running our AngularJS expressions as its own. jQuery is also included with Bootstrap, but we aren't using it.
 
 # Tests
 
@@ -91,3 +93,17 @@ unit tests of the models
 # Platform
 
 We used the rackspace open cloud platform (http://www.rackspace.com/cloud) to host our website on a URL provided by namecheap (https://www.namecheap.com). For server installation and setup we used a presentation by Everett, a rackspace employee (http://everett-toews.github.io/rackspace-developer-doubleplusgood/presentation/#/). Our rackspace VM utilizes Django to create the framework for our website and to link URLs to html pages (https://www.djangoproject.com).
+
+https://github.com/nsaid-team/gotopaws/wiki
+
+We created two VMs -- a dev VM at 104.130.175.34, reachable from (gotopaws.co) and (gotopaws.me) and a test vm at IP: 104.130.13.110 reachable from (gotopaws.me).
+
+## Team Workflow: what we did right, and what we would do differently
+
+We created a development branch, dev-branch, and a master branch. Most of our commits are in dev-branch and are thus not listed on the About page: (https://help.github.com/articles/why-are-my-contributions-not-showing-up-on-my-profile/). For a group of 5, our plan was to meet from noon-8 or 9 or midnight and frequently after in GDC every day since Thursday, with the provision that if you couldn't make it in one day, keep an eye on slack as much as possible and meet the next day. It seemed to work fairly well, though to do it over again it would have been much more beneficial to all decide on a site map the first day and all work towards that goal from day 1. We didn't create one until Saturday. 
+
+https://github.com/nsaid-team/gotopaws/wiki/Hours-Spent
+
+## Problems
+
+- We spent way too much time trying to get angular to play nicely with our json data. We spent a considerable amount of time gathering data sets and building cherry-picked toy datasets to hand off to the frontend team so they had a concrete data structure to start referencing. In the end it needs to be done, but not for the proof-of-concept phase. We attempted several different implementations. First we created a 3 pet json file, a 3 shelter json file, and a 3 city json file. The idea was to have each of the pages loading the json in their controllers and have the modules use that to generate content. We had problems getting the json to load in to the controllers. We also attempted to copy/paste the json objects in to the controllers directly but could not get that implemented either. If we were to start over, we would have written static html files for the whole site and added bits and pieces of angular from there probably would have been more successful and less stressful.
