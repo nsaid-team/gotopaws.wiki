@@ -88,7 +88,7 @@ We are using AngularJS to serve dynamic content to our front end. After numerous
 
 # Tests
 
-unit tests of the models
+Our unit tests have 4 categories: pet tests, shelter tests, city tests, and api tests. Pet tests 
 
 # Platform
 
