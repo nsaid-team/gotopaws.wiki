@@ -88,7 +88,7 @@ We are using AngularJS to serve dynamic content to our front end. After numerous
 
 # Tests
 
-Our unit tests have 4 categories: pet tests, shelter tests, city tests, and api tests. Pet tests 
+Our unit tests have 4 categories: pet tests, shelter tests, city tests, and api tests. Pet tests create an object and then assert that the values created are equivalent. Shelters and cities do the same, but with their own fields. API tests make api calls, and test for (application/json) response codes.
 
 # Platform
 
@@ -104,7 +104,7 @@ We created a development branch, dev-branch, and a master branch. Most of our co
 
 https://github.com/nsaid-team/gotopaws/wiki/Hours-Spent
 
-My advice to future teams is to tentatively pick a data set (almost without exception it should be pullable from an api), and once you have decided on a topic/data create a site map the first day you all meet. Then, sort through the data and find what attributes are available and use that information to populate the site map with actual variable names. Frontend and backend teams should be working towards that goal from then on. We had to redesign our models several times because they didn't fit the project spec and/or weren't distinct data models (at one point our models were to be Shelters/Dogs/Cats).d
+My advice to future teams is to tentatively pick a data set (almost without exception it should be pullable from an api), and once you have decided on a topic/data create a site map the first day you all meet. Then, sort through the data and find what attributes are available and use that information to populate the site map with actual variable names. Frontend and backend teams should be working towards that goal from then on. We had to redesign our models several times because they didn't fit the project spec and/or weren't distinct data models (at one point our models were to be Shelters/Dogs/Cats).
 
 ## Problems
 
