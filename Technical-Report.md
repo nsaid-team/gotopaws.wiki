@@ -1,7 +1,7 @@
 # Team NSAID
 ## Project: Goto Paws
 
-Team NSAID is Nelma Perera, Sam Morris, Alex Adams, Ian Smith, and Daniela Reyes
+Team NSAID is Nelma Perera, Sam Morris, Alex Adams, Ian Smith, and Daniela Reyes. Why GotoPaws? It's a lame basic joke.
 
 # Introduction
 
