@@ -31,4 +31,4 @@ Daniela Reyes  **EID:**dir253  **Github:** daniela-reyes **email:** danielareyes
 
 Ian Smith      **EID:** ics245 **Github:**  icsmith  **email:**ianc.smith@live.com
 
-Alexander Adams **EID:** aga636 **Github:** alexanderadams ** email:** alexander.adams.mail@gmail.com
+Alexander Adams **EID:** aga636 **Github:** alexanderadams **email:** alexander.adams.mail@gmail.com
