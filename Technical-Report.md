@@ -104,6 +104,8 @@ We created a development branch, dev-branch, and a master branch. Most of our co
 
 https://github.com/nsaid-team/gotopaws/wiki/Hours-Spent
 
+My advice to future teams is to tentatively pick a data set (almost without exception it should be pullable from an api), and once you have decided on a topic/data create a site map the first day you all meet. Then, sort through the data and find what attributes are available and use that information to populate the site map with actual variable names. Frontend and backend teams should be working towards that goal from then on. We had to redesign our models several times because they didn't fit the project spec and/or weren't distinct data models (at one point our models were to be Shelters/Dogs/Cats).d
+
 ## Problems
 
 - We spent way too much time trying to get angular to play nicely with our json data. We spent a considerable amount of time gathering data sets and building cherry-picked toy datasets to hand off to the frontend team so they had a concrete data structure to start referencing. In the end it needs to be done, but not for the proof-of-concept phase. We attempted several different implementations. First we created a 3 pet json file, a 3 shelter json file, and a 3 city json file. The idea was to have each of the pages loading the json in their controllers and have the modules use that to generate content. We had problems getting the json to load in to the controllers. We also attempted to copy/paste the json objects in to the controllers directly but could not get that implemented either. If we were to start over, we would have written static html files for the whole site and added bits and pieces of angular from there probably would have been more successful and less stressful.
