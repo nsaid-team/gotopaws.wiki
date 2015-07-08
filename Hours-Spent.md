@@ -11,3 +11,5 @@ Sunday 7/5/15 4 of us 12-4pm, 2 of us 9-5am -> 14
 Monday 7/6/15 4 of us 3pm-1am
 
 Tuesday 7/7/15 4 to 5 of us from 10am-10pm
+
+~204 logged
