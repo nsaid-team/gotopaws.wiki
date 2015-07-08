@@ -51,14 +51,32 @@ The data models used for this project are Pets, Shelters, and Models.
 
 Pets represents a table containing:
 
-- petsid (a primary key)
-- name, a max lenght 100 CharField django.db.models.Model object
-- age,a max lenght 20 CharField django.db.models.Model object
-- size, a max lenght 20 CharField django.db.models.Model object
-- breed, a max lenght 100 CharField django.db.models.Model object
-- shelter, a max lenght 100 CharField django.db.models.Model object
-- city (a foreign key for the Cities table)
-- pic_url, a max lenght 500 CharField django.db.models.Model object
+- petsid, a primary key
+- name, a max length 100 CharField django.db.models.Model object
+- age,a max length 20 CharField django.db.models.Model object
+- size, a max length 20 CharField django.db.models.Model object
+- breed, a max length 100 CharField django.db.models.Model object
+- shelter, a max length 100 CharField django.db.models.Model object
+- city, a foreign key for the Cities table
+- pic_url, a max length 500 CharField django.db.models.Model object
+
+Shelters represents a table containing:
+
+- shelterid, a primary key
+- name, a max length 300 CharField django.db.models.Model object
+- address, a max length 200 CharField django.db.models.Model object
+- city, a foreign key for the Cities table
+- state, a max length 50 CharField django.db.models.Model object
+- phone, a max length 50 CharField django.db.models.Model object
+- email = a max length 100 CharField django.db.models.Model object
+- hours = a max length 200 CharField django.db.models.Model object
+
+Cities represents a table containing:
+
+- name, part of a composite primary key, a max length 100 CharField django.db.models.Model object
+- state, part of a composite primary key, a max length 300 CharField django.db.models.Model object
+- country, a max length 100 CharField django.db.models.Model object
+- vet_url, a max length 500 CharField django.db.models.Model object
 
 ###HTML
 We mixed and matched templates using Bootstrap-3.3.5-dist (www.getBootstrap.com). The nav-bar is copied statically across each file we make. Currently, all of our links are static references to other html pages. The pictures all live in an img folder and are referenced statically by relative locations. If the html files or the img files move, the website will break. We will later implemtent dynamic loading of all assets.
