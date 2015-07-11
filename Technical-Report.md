@@ -138,17 +138,17 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
 for python 2, provide the -p flag with the path to a python 2 executable.
 
-- Install Django pip (adapted from the "Installing an official release with pip" instructions at https://docs.djangoproject.com/en/1.8/topics/install/):
+- Install Django pip (adapted from the "Installing an official release with pip" instructions at https://docs.djangoproject.com/en/1.8/topics/install/):  
     
-    - sudo pip3 install django==1.8.2
+    sudo pip3 install django==1.8.2
 
-which will install the django module to ~/.local/lib/python3.4/site-packages/django/. For python 2:
+ which will install the django module to ~/.local/lib/python3.4/site-packages/django/. For python 2:
     
-    - sudo pip install django==1.8.2
+    sudo pip install django==1.8.2
 
 - Open port 8000 in the firewall
-        
-        sudo ufw allow 8000
+    
+    sudo ufw allow 8000
 # Post Mortem
 
 ## Post Mortem: Team Workflow
