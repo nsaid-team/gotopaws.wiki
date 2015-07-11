@@ -142,7 +142,7 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
       sudo pip3 install django==1.8.2
 
- which will install the django module to ~/.local/lib/python3.4/site-packages/django/. For python 2:
+which will install the django module to ~/.local/lib/python3.4/site-packages/django/. For python 2:
 
       sudo pip install django==1.8.2
 
