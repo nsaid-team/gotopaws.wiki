@@ -144,7 +144,7 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
   which will install the django module to ~/.local/lib/python3.4/site-packages/django/. For python 2:
 
-      `sudo pip install django==1.8.2` 
+      `sudo pip install django==1.8.2`  
 
 - Open port 8000 in the firewall
 
