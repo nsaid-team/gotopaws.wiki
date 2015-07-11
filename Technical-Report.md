@@ -5,7 +5,7 @@ Team NSAID is Nelma Perera, Sam Morris, Alex Adams, Ian Smith, and Daniela Reyes
 
 # Introduction
 
-## Problem
+## Introduction: Problem
 
 People who are looking to adopt a shelter pet may not know their options when it comes to looking for a shelter to find a pet in, what pets are available in their area, and what pet-centric resources are available in their city.
 
@@ -13,7 +13,7 @@ GotoPaws exists to provide one place for people to find information about shelte
 
 Addionally, many people who want to find a specific breed of animal are willing to travel to different cities in order to find their future furball. These people may be doubly unfamiliar with the resources available to them in another city, but with Goto Paws they can find them easily.
 
-## Use Cases
+## Introduction: Use Cases
 
 Case #1: Holly lives in La Vernia, about an hour away from San Antonio, and she wants to adopt a dog. She really has her heart set on a bull terrier, and has been dropping the one local shelter but she can never seem to find one. She'd be willing to travel to a neighboring city but she doesn't know what shelters exist there, and doesn't want to go to the trouble of driving all over a strange town and possibly not find a new bull terrier pal. Using GotoPaws, she's able to get a list of many cities' worth of pets, sortable by breed, and she finds a bull terrier Cookie in foster care in Dallas. She finds Cookie's shelter, calls them and sets up a weekend appointment to drive up and meet him.
 
@@ -21,9 +21,9 @@ Case #2: Winston uses GotoPaws to find a cat in a local shelter. He adopts a Sia
 
 Case #3: Oscar is a new transplant to Houston after receiving a job offer there. He is renting a new house with a big yard, and is enjoying his new but unfamiliar city. He's also very active and is looking for a dog to be his jogging partner. While he's not particular about breed or age, his lease on his house has a weight limit on pets and he really wants a dog that's no couch potato. Using GotoPaws, he's able to find a medium weight dog, Charlie, at a local shelter as well as a nearby dog park. He's not sure that Charlie's the dog for him, but when he goes to meet Charlie and her foster at the dog park Charlie runs around it like a mad woman. Oscar is super excited to know that she's as high energy as him and they go back to the shelter to sign adoption papers.
 
-## Design
+# Design
 
-### RESTful API
+## Design: RESTful API
 
 We used Apiary to create an API mock and document. Our api documentation is available at (http://docs.gotopaws1.apiary.io/). The API mock server is available at (http://private-300ca-nsaid.apiary-mock.com/) serving mock json responses.
 
@@ -43,7 +43,7 @@ http://private-300ca-nsaid.apiary-mock.com/cities/
 
 Returns a json object including a list of city dictionaries, including the name, state, country, shelters, pets, and vet_url key/value pairs.
 
-### DB Models
+## Design: DB Models
 
 Our database models can be viewed in UML form at the (https://github.com/nsaid-team/gotopaws/blob/dev-branch/UML.pdf) location.
 
@@ -80,10 +80,10 @@ Cities represents a table containing:
 
 TODO: the cities have yet-to-be-implemented lists of vets, dog parks, and groomers. Proof of concept data for these fields has been gathered from api.yelp.com and is currently in github at (https://github.com/nsaid-team/gotopaws/blob/dev-branch/scratch/sfmorris/city_dataset.json).
 
-###HTML
+## Design: HTML
 We mixed and matched templates using Bootstrap-3.3.5-dist (www.getBootstrap.com). The nav-bar is copied statically across each file we make. For phase 1, all of our links are static references to other html pages. The pictures all live in an img folder and are referenced statically by relative locations. If the html files or the img files move, the website will break so this implementation will change after phase 1 with implementation of dynamic loading of all assets.
 
-###JavaScript
+## Design: JavaScript
 We are using AngularJS to serve dynamic content to our front end. After numerous attempts at getting it working in phase 1, it is currently not stuffing json objects in to the html pages. We are using the {% verbatim %} {% endverbatim %} tags to prevent django from running our AngularJS expressions as its own. jQuery is also included with Bootstrap, but we aren't using it.
 
 # Tests
@@ -98,7 +98,7 @@ https://github.com/nsaid-team/gotopaws/wiki
 
 We created two VMs -- a dev VM at 104.130.175.34, reachable from (gotopaws.co) and (gotopaws.me) and a test vm at IP: 104.130.13.110 reachable from (gotopaws.me).
 
-### VM Setup instructions
+## Platform: VM Setup instructions
 
 Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/presentation/#/
 
@@ -127,8 +127,9 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
     ssh -i .ssh/id_rsa NON_ROOT_USER@my.server.ipv4.address
 
+# Post Mortem
 
-## Team Workflow: what we did right, and what we would do differently
+## Post Mortem: Team Workflow
 
 We created a development branch, dev-branch, and a master branch. Most of our commits are in dev-branch and are thus not listed on the About page: (https://help.github.com/articles/why-are-my-contributions-not-showing-up-on-my-profile/). For a group of 5, our plan was to meet from noon-8 or 9 or midnight and frequently after in GDC every day since Thursday, with the provision that if you couldn't make it in one day, keep an eye on slack as much as possible and meet the next day. It seemed to work fairly well, though to do it over again it would have been much more beneficial to all decide on a site map the first day and all work towards that goal from day 1. We didn't create one until Saturday. 
 
@@ -140,7 +141,7 @@ We would also advise future teams that after deciding a topic, gathering data, a
 
 Looking at previous years' teams projects was also helpful.
 
-## Problems
+## Post Mortem: Problems
 
 - We spent way too much time trying to get angular to play nicely with our json data. We spent a considerable amount of time gathering data sets and building cherry-picked toy datasets to hand off to the frontend team so they had a concrete data structure to start referencing. In the end it needs to be done, but not for the proof-of-concept phase. We attempted several different implementations. First we created a 3 pet json file, a 3 shelter json file, and a 3 city json file. The idea was to have each of the pages loading the json in their controllers and have the modules use that to generate content. We had problems getting the json to load in to the controllers. We also attempted to copy/paste the json objects in to the controllers directly but could not get that implemented either. If we were to start over, we would have written static html files for the whole site and added bits and pieces of angular from there probably would have been more successful and less stressful.
 
