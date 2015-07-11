@@ -119,36 +119,36 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
 - Once logged in, download and run the secure.sh script. Ask a team member what the username and password to provide to the script should be:
     
-      wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh
+      `wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh
       chmod u+x secure.sh
-      ./secure.sh
+      ./secure.sh`
 
 - Log out. Then, log back in as the non-root user:
 
-      ssh -i .ssh/id_rsa NON_ROOT_USER@my.server.ipv4.address
+      `ssh -i .ssh/id_rsa NON_ROOT_USER@my.server.ipv4.address`
 
 - Next, download the tools you will need to download, install, and deploy django -- git, pip, and virtualenv. If you're going to be running django under python3 (as we are) you need only install git. The tools can be grabbed from apt-get thus:
 
-      sudo apt-get -y install git python-pip python-virtualenv
+      `sudo apt-get -y install git python-pip python-virtualenv`
 
 - Create and activate a python3 virtualenv:
 
-      virtualenv -p python3 my-venv
-      source my-venv/bin/activate
+      `virtualenv -p python3 my-venv
+      source my-venv/bin/activate`
 
   for python 2, provide the -p flag with the path to a python 2 executable.
 
 - Install Django pip (adapted from the "Installing an official release with pip" instructions at https://docs.djangoproject.com/en/1.8/topics/install/):
 
-      sudo pip3 install django==1.8.2
+      `sudo pip3 install django==1.8.2`
 
 which will install the django module to ~/.local/lib/python3.4/site-packages/django/. For python 2:
 
-      sudo pip install django==1.8.2
+      `sudo pip install django==1.8.2`
 
 - Open port 8000 in the firewall
 
-      sudo ufw allow 8000
+      `sudo ufw allow 8000`
 
 # Post Mortem
 
