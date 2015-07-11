@@ -115,7 +115,7 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 - The server may take up to 2 minutes to build after you create it. It's important to use the following steps to secure the server soon after creating it -- malicious hackers may be wardialing to find newly created VMs in the rackspace IP range.
 - Once the server shows up as active, connect to it by running:
 
-      ssh -i .ssh/id_rsa root@my.server.ipv4.address
+      `ssh -i .ssh/id_rsa root@my.server.ipv4.address`
 
 - Once logged in, download and run the secure.sh script. Ask a team member what the username and password to provide to the script should be:
     
