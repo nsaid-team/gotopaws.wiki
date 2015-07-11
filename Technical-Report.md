@@ -156,10 +156,17 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
       `sudo ufw allow 8000`
 
-- Create the django gotopaws project with the django-admin.py script. The script should live in your $PATH already, if not look for it in your my-venv/bin/ folder:
+- Create the django gotopaws project with the django-admin.py script. The script should live in your $PATH already, if not look for it in your my-venv/bin/ folder. Run the script using the startproject argument and the project name, like so:
 
     `django-admin.py startproject gotopaws`
 
+  This will create a new my-venv/gotopaws/ folder containing my-venv/gotopaws/manage.py and a my-venv/gotopaws/gotopaws subfolder. Later on we will use the {settings,urls,wsgi}.py files inside this subfolder.
+
+- Start the server by running:
+
+    `python3 manage.py runserver IPADDRESS:PORT`
+
+  where IPADDRESS is the ip address of your test server and port could be "80" or "8000", depending on your DNS setup. If you want to run on port 80 you will need to run the above command as sudo.
 
 # Post Mortem
 
