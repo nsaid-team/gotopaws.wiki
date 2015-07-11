@@ -114,7 +114,7 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 - Copy and paste your public key from ~/yourusername/.ssh/id_rsa.pub if it already exists and paste it to the form. Then, click the "Add Public Key" button. If you don't already have a public key, the "How to get a public key" link will take you to an ssh-keygen tutorial you can use to create a public and private key pair.
 - The server may take up to 2 minutes to build after you create it. It's important to use the following steps to secure the server soon after creating it -- malicious hackers may be wardialing to find newly created VMs in the rackspace IP range.
 - Once the server shows up as active, connect to it by running:
-    
+
     ssh -i .ssh/id_rsa root@my.server.ipv4.address
 
 - Once logged in, download and run the secure.sh script. Ask a team member what the username and password to provide to the script should be:
@@ -124,31 +124,32 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
     ./secure.sh
 
 - Log out. Then, log back in as the non-root user:
-    
+
     ssh -i .ssh/id_rsa NON_ROOT_USER@my.server.ipv4.address
 
 - Next, download the tools you will need to download, install, and deploy django -- git, pip, and virtualenv. If you're going to be running django under python3 (as we are) you need only install git. The tools can be grabbed from apt-get thus:
-    
+
     sudo apt-get -y install git python-pip python-virtualenv
 
 - Create and activate a python3 virtualenv:
-    
+
     virtualenv -p python3 my-venv
     source my-venv/bin/activate
 
-for python 2, provide the -p flag with the path to a python 2 executable.
+  for python 2, provide the -p flag with the path to a python 2 executable.
 
 - Install Django pip (adapted from the "Installing an official release with pip" instructions at https://docs.djangoproject.com/en/1.8/topics/install/):  
-    
+
     sudo pip3 install django==1.8.2
 
  which will install the django module to ~/.local/lib/python3.4/site-packages/django/. For python 2:
-    
+
     sudo pip install django==1.8.2
 
 - Open port 8000 in the firewall
-    
+
     sudo ufw allow 8000
+
 # Post Mortem
 
 ## Post Mortem: Team Workflow
