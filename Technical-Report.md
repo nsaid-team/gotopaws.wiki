@@ -146,9 +146,20 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
   `sudo pip install django==1.8.2`
 
+- Verify successful installation by running:
+
+    `pip freeze`
+
+  and look for the "Django==1.8.3" package listed.
+
 - Open port 8000 in the firewall
 
       `sudo ufw allow 8000`
+
+- Create the django gotopaws project with the django-admin.py script. The script should live in your $PATH already, if not look for it in your my-venv/bin/ folder:
+
+    `django-admin.py startproject gotopaws`
+
 
 # Post Mortem
 
