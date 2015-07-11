@@ -119,9 +119,9 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
 - Once logged in, download and run the secure.sh script. Ask a team member what the username and password to provide to the script should be:
     
-      `wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh
-      chmod u+x secure.sh
-      ./secure.sh`
+      `wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh`
+      `chmod u+x secure.sh`
+      `./secure.sh`
 
 - Log out. Then, log back in as the non-root user:
 
@@ -133,8 +133,8 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
 - Create and activate a python3 virtualenv:
 
-      `virtualenv -p python3 my-venv
-      source my-venv/bin/activate`
+      `virtualenv -p python3 my-venv`
+      `source my-venv/bin/activate`
 
   for python 2, provide the -p flag with the path to a python 2 executable.
 
