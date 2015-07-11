@@ -138,7 +138,7 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
   for python 2, provide the -p flag with the path to a python 2 executable.
 
-- Install Django pip (adapted from the "Installing an official release with pip" instructions at https://docs.djangoproject.com/en/1.8/topics/install/):  
+- Install Django pip (adapted from the "Installing an official release with pip" instructions at https://docs.djangoproject.com/en/1.8/topics/install/):
 
       sudo pip3 install django==1.8.2
 
