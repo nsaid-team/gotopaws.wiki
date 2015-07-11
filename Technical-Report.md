@@ -168,6 +168,14 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
   where IPADDRESS is the ip address of your test server and port could be "80" or "8000", depending on your DNS setup. If you want to run on port 80 you will need to run the above command as sudo.
 
+- Check that the default page is being served now that the server is up. Open a browser and attempt to go to http://whatevertheipaddressis:theport. If you're unable to hit the page from an outside host, try running
+
+    `wget IPADDRESS:PORT`
+
+  and troubleshoot from there.
+
+- 
+
 # Post Mortem
 
 ## Post Mortem: Team Workflow
