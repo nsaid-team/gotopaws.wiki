@@ -14,11 +14,12 @@ BRANCH: master
 
 ### To Start Server
 - ssh in as nsaid
-- set up your virtual env with
+- A virtualenv has been set up. Activate it with:
     `source /home/nsaid/virtualenvs/py3env/bin/activate`
 - cd to the project directory in /home/gotopaws
-- `python manage.py runserver IP:Port`
-- *Don't use sudo to run the above command. Sudo has a different PYTHONPATH that points to 2.7 site-packages. Just run using the nsaid user and the virtualenv PYTHONPATH.*
+- Run the manage.py script, explicitly specifying the python executable inside the virtual environment:
+    `sudo /home/nsaid/virtualenvs/py3env/bin/python3.4 manage.py runserver IP:Port`
+- *sudo is necessary to run on port 80*
 
 To login with your public key: ssh -i .ssh/id_rsa nsaid@Insert.VM.IP.Here
 
