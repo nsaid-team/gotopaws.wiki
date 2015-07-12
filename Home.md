@@ -13,7 +13,9 @@ URL: gotopaws.me
 BRANCH: master  
 
 ### To Start Server
-- ssh in as nsaid
+- SSH Instructions: ssh in as nsaid@nsaid.me for the dev server or nsaid@gotopaws.me for the test server
+- Rackspace Console Instructions:
+  - log in to mycloud.rackspace.com with the username (sfmorris : ????? for dev, alexanderadams : our password with a capital first letter and a trailing 1 for test), then select the server and go to the Console page
 - A virtualenv has been set up. Activate it with:
     `source /home/nsaid/virtualenvs/py3env/bin/activate`
 - cd to the project directory in /home/gotopaws
