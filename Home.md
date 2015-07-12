@@ -17,7 +17,8 @@ BRANCH: master
 - set up your virtual env with
     `source /home/nsaid/virtualenvs/py3env/bin/activate`
 - cd to the project directory in /home/gotopaws
-- `sudo python3.4 manage.py runserver IP:Port`
+- `python manage.py runserver IP:Port`
+- *Don't use sudo to run the above command. Sudo has a different PYTHONPATH that points to 2.7 site-packages. Just run using the nsaid user and the virtualenv PYTHONPATH.*
 
 To login with your public key: ssh -i .ssh/id_rsa nsaid@Insert.VM.IP.Here
 
