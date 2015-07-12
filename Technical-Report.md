@@ -188,7 +188,28 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 - Stuff the db name in DATABASES.default.NAME in Setttings.py
 - Settings.py change DATABASES.default.ENGINE to mysql.connector.django
 
+### Set up coverage testing in django
 
+- install the django-nose app (http://django-testing-docs.readthedocs.org/en/latest/coverage.html) 
+
+    `pip install django-nose`  
+
+  and make the needed updates to Settings.py
+
+
+`INSTALLED_APPS = (
+    # ...
+    'django_nose',
+)
+
+# Use nose to run all tests
+TEST_RUNNER = 'django_nose.NoseTestSuiteRunner'
+
+# Tell nose to measure coverage on the 'foo' and 'bar' apps
+NOSE_ARGS = [
+    '--with-coverage',
+    '--cover-package=foo,bar',
+]`
 
 
 # Post Mortem
