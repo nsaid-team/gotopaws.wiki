@@ -188,6 +188,9 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 - Stuff the db name in DATABASES.default.NAME in Setttings.py
 - Settings.py change DATABASES.default.ENGINE to mysql.connector.django
 
+- .frm file will be located at?
+- python manage.py createsuperuser ?
+
 ### Set up coverage testing in django
 
 - install the django-nose app (http://django-testing-docs.readthedocs.org/en/latest/coverage.html) 
