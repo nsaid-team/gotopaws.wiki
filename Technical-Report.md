@@ -174,7 +174,10 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
   and troubleshoot from there.
 
-- pip install --allow-all-external mysql-connector-python
+- Install the mysql-connector-python package from the multiplay repository:
+    `pip install git+https://github.com/multiplay/mysql-connector-python`  
+    `pip install djutils`  
+
 
 # Post Mortem
 
