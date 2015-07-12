@@ -179,6 +179,17 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
     `pip install git+https://github.com/multiplay/mysql-connector-python`  
     `pip install djutils`  
 
+- Install the mysql service, and activate it. When the start script asks you for a password, use the password that we've been sharing.
+    `sudo apt-get install mysql-server mysql-client`
+    `sudo service mysql start`
+
+- Stuff the password that we've been sharing in to Settings.py in DATABASES.default.PASSWORD
+- start a mysql shell and run "CREATE DATABASE gotopawsdb"
+- Stuff the db name in DATABASES.default.NAME in Setttings.py
+- Settings.py change DATABASES.default.ENGINE to mysql.connector.django
+
+
+
 
 # Post Mortem
 
