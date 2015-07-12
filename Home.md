@@ -12,7 +12,12 @@ IP: 104.130.13.110
 URL: gotopaws.me  
 BRANCH: master  
 
-Command to start server: sudo python3 manage.py runserver IP:Port
+### To Start Server
+- ssh in as nsaid
+- set up your virtual env with
+    `source /home/nsaid/virtualenvs/py3env/bin/activate`
+- cd to the project directory in /home/gotopaws
+- `sudo python3.4 manage.py runserver IP:Port`
 
 To login with your public key: ssh -i .ssh/id_rsa nsaid@Insert.VM.IP.Here
 
