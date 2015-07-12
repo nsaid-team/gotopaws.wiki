@@ -1,14 +1,14 @@
 Welcome to the gotopaws wiki!
 
 ### Dev VM
-IP: 104.130.175.34
-URL: nsaid.co, nsaid.me
-BRANCH: dev-branch
+IP: 104.130.175.34  
+URL: nsaid.co, nsaid.me  
+BRANCH: dev-branch  
 
 ### Test VM
-IP: 104.130.13.110
-URL: gotopaws.me
-BRANCH: master
+IP: 104.130.13.110  
+URL: gotopaws.me  
+BRANCH: master  
 
 Command to start server: python manage.py runserver IP:Port
 
