@@ -174,7 +174,7 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
   and troubleshoot from there.
 
-- 
+- pip install --allow-all-external mysql-connector-python
 
 # Post Mortem
 
