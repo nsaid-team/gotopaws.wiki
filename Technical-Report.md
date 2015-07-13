@@ -84,7 +84,7 @@ TODO: the cities have yet-to-be-implemented lists of vets, dog parks, and groome
 
 The command `sqlclear` will display the commands needed to clear the database and can be piped into the shell with the following command:
 
-`python ../manage.py sqlclear | python ../manage.py  dbshell`
+`python ../manage.py sqlclear nsaid | python ../manage.py  dbshell`
 
 The command `sql <app name>` displays the commands needed to create the database tables for the app. The following command will ppipe those commands into the shell:
 
