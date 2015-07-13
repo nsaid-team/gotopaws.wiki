@@ -80,6 +80,23 @@ Cities represents a table containing:
 
 TODO: the cities have yet-to-be-implemented lists of vets, dog parks, and groomers. Proof of concept data for these fields has been gathered from api.yelp.com and is currently in github at (https://github.com/nsaid-team/gotopaws/blob/dev-branch/scratch/sfmorris/city_dataset.json).
 
+### Clearing and Populating the Database
+
+The command `sqlclear` will display the commands needed to clear the database and can be piped into the shell with the following command:
+
+`python ../manage.py sqlclear | python ../manage.py  dbshell`
+
+The command `sql <app name>` displays the commands needed to create the database tables for the app. The following command will ppipe those commands into the shell:
+
+`python ../manage.py sql nsaid | python ../manage.py dbshell`
+
+We created a script that will take in json files and populate the database tables automatically. The script needs to be in the same folder as the json files and can be run with the following command:
+
+`python ../manage.py shell < test_insert_script.py`
+
+Reference:
+http://eli.thegreenplace.net/2014/02/20/clearing-the-database-with-django-commands
+
 ## Design: HTML
 We mixed and matched templates using Bootstrap-3.3.5-dist (www.getBootstrap.com). The nav-bar is copied statically across each file we make. For phase 1, all of our links are static references to other html pages. The pictures all live in an img folder and are referenced statically by relative locations. If the html files or the img files move, the website will break so this implementation will change after phase 1 with implementation of dynamic loading of all assets.
 
