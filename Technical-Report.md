@@ -92,7 +92,7 @@ The command `sql <app name>` displays the commands needed to create the database
 
 We created a script that will take in json files and populate the database tables automatically. The script needs to be in the same folder as the json files and can be run with the following command:
 
-`python ../manage.py shell < test_insert_script.py`
+`python ../manage.py shell < json_insert_script.py`
 
 Reference:
 http://eli.thegreenplace.net/2014/02/20/clearing-the-database-with-django-commands
