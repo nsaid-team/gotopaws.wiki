@@ -113,6 +113,9 @@ http://eli.thegreenplace.net/2014/02/20/clearing-the-database-with-django-comman
 ## Design: HTML
 We mixed and matched templates using Bootstrap-3.3.5-dist (www.getBootstrap.com). The nav-bar is copied statically across each file we make. For phase 1, all of our links are static references to other html pages. The pictures all live in an img folder and are referenced statically by relative locations. If the html files or the img files move, the website will break so this implementation will change after phase 1 with implementation of dynamic loading of all assets.
 
+### Django URL Dispatcher
+Whenever a user goes to a URL, either from a link from an html page or from typing it in, Django uses a URL dispatcher to find and load the appropriate html page as well as give that page database information if needed. The Dispatcher works by loading a list of URL patterns that are located in url.py and iterates through the list until it finds a pattern that matches the inputted URL. Each pattern also includes a view function that gets called. The view function loads the appropriate html template and returns that page so Django can load it for the user. For our dynamically allocated html pages, the view function loads a list of objects from our database and renders the html template with that list so the page can display that information.
+
 ## Design: JavaScript
 We are using AngularJS to serve dynamic content to our front end. After numerous attempts at getting it working in phase 1, it is currently not stuffing json objects in to the html pages. We are using the {% verbatim %} {% endverbatim %} tags to prevent django from running our AngularJS expressions as its own. jQuery is also included with Bootstrap, but we aren't using it.
 
