@@ -225,6 +225,14 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
     `CREATE DATABASE nsaid;`
 
+- clone in to the ~/ dir:
+
+    `git clone https://github.com/nsaid-team/gotopaws.git . `
+    `git fetch`
+    `git branch`
+    `git checkout dev-branch`
+    `git pull`
+
 - Stuff the db name 'nsaid' in DATABASES.default.NAME in setttings.py
 - Settings.py change DATABASES.default.ENGINE to mysql.connector.django
 - make USER 'root'
