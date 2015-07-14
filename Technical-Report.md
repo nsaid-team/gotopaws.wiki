@@ -233,14 +233,15 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
     `git checkout dev-branch`
     `git pull`
 
-- Stuff the db name 'nsaid' in DATABASES.default.NAME in setttings.py
+- MAKE SURE the db name 'nsaid' in DATABASES.default.NAME in setttings.py
 - Settings.py change DATABASES.default.ENGINE to mysql.connector.django
-- make USER 'root'
+- make USER 'root'....OTHERWISE SOMETHING WEIRD IS GOING ON WITH YOUR GIT-FU
 
-- git pull?
-- edit models.py
+- sudo pip3 install git+https://github.com/django-tastypie/django-tastypie
 
 - python manage.py createsuperuser ?
+
+- start server
 
 ### Set up coverage testing in django
 
