@@ -121,7 +121,7 @@ We are using AngularJS to serve dynamic content to our front end. After numerous
 
 # Tests
 
-Our unit tests have 4 categories: pet tests, shelter tests, city tests, and api tests. Pet tests create an object and then assert that the values created are equivalent. Shelters and cities do the same, but with their own fields. API tests make api calls, and test for (application/json) response codes.
+Our unit tests have 4 categories: pet tests, shelter tests, city tests, and api tests. Pet tests create an object and then assert that the values created are equivalent. Shelters and cities do the same, but with their own fields. API tests make api calls, and test for (application/json) response codes. For the pet, shelter, and city tests we test empty values as well as very large values to make sure our database can handle a variety of input.
 
 # Platform
 
