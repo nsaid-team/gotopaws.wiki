@@ -47,36 +47,49 @@ Returns a json object including a list of city dictionaries, including the name,
 
 Our database models can be viewed in UML form at the (https://github.com/nsaid-team/gotopaws/blob/dev-branch/UML.pdf) location.
 
+![](https://raw.githubusercontent.com/nsaid-team/gotopaws/dev-branch/UML.png)
+
 The data models used for this project are Pets, Shelters, and Models.
 
 Pets represents a table containing:
 
 - petsid, a primary key
-- name, a max length 100 CharField django.db.models.Model object
-- age,a max length 20 CharField django.db.models.Model object
-- size, a max length 20 CharField django.db.models.Model object
-- breed, a max length 100 CharField django.db.models.Model object
-- shelter, a max length 100 CharField django.db.models.Model object
-- city, a foreign key for the Cities table
-- pic_url, a max length 500 CharField django.db.models.Model object
+- pet_name, a max length 300 CharField django.db.models.Model object
+- pet_age, a max length 50 CharField django.db.models.Model object
+- pet_size, a max length 50 CharField django.db.models.Model object
+- pet_breed, a max length 200 CharField django.db.models.Model object
+- pet_shelter, a max length 300 CharField django.db.models.Model object
+- pet_city, a foreign key for the Cities table
+- pic_pic_url, a max length 1000 CharField django.db.models.Model object
+- pic_pic_large, a max length 1000 CharField django.db.models.Model object
+- pic_url, a max length 1000 CharField django.db.models.Model object
 
 Shelters represents a table containing:
 
 - shelterid, a primary key
-- name, a max length 300 CharField django.db.models.Model object
-- address, a max length 200 CharField django.db.models.Model object
-- city, a foreign key for the Cities table
-- state, a max length 50 CharField django.db.models.Model object
-- phone, a max length 50 CharField django.db.models.Model object
-- email = a max length 100 CharField django.db.models.Model object
-- hours = a max length 200 CharField django.db.models.Model object
+- shelter_name, a max length 300 CharField django.db.models.Model object
+- shelter_address, a max length 1000 CharField django.db.models.Model object
+- shelter_city, a foreign key for the Cities table
+- shelter_state, a max length 50 CharField django.db.models.Model object
+- shelter_phone, a max length 50 CharField django.db.models.Model object
+- shelter_email = a max length 200 CharField django.db.models.Model object
+- shelter_hours = a max length 200 CharField django.db.models.Model object
+- shelter_pic = a max length 1000 CharField django.db.models.Model object
+- shelter_url = a max length 1000 CharField django.db.models.Model object
 
 Cities represents a table containing:
 
-- name, part of a composite primary key, a max length 100 CharField django.db.models.Model object
-- state, part of a composite primary key, a max length 300 CharField django.db.models.Model object
-- country, a max length 100 CharField django.db.models.Model object
-- vet_url, a max length 500 CharField django.db.models.Model object
+- city_name, part of a composite primary key, a max length 300 CharField django.db.models.Model object
+- city_state, part of a composite primary key, a max length 50 CharField django.db.models.Model object
+- city_country, a max length 200 CharField django.db.models.Model object
+- city_vet_url, a max length 1000 CharField django.db.models.Model object
+- city_groomer_url, a max length 1000 CharField django.db.models.Model object
+- city_park_url, a max length 1000 CharField django.db.models.Model object
+- city_pic, a max length 1000 CharField django.db.models.Model object
+- city_vet_pic, a max length 1000 CharField django.db.models.Model object
+- city_park_pic, a max length 1000 CharField django.db.models.Model object
+- city_groomer_pic, a max length 1000 CharField django.db.models.Model object
+- city_url, a max length 1000 CharField django.db.models.Model object
 
 TODO: the cities have yet-to-be-implemented lists of vets, dog parks, and groomers. Proof of concept data for these fields has been gathered from api.yelp.com and is currently in github at (https://github.com/nsaid-team/gotopaws/blob/dev-branch/scratch/sfmorris/city_dataset.json).
 
