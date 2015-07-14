@@ -129,7 +129,7 @@ We used the rackspace open cloud platform (http://www.rackspace.com/cloud) to ho
 
 https://github.com/nsaid-team/gotopaws/wiki
 
-We created two VMs -- a dev VM at 104.130.175.34, reachable from (gotopaws.co) and (gotopaws.me) and a test vm at IP: 104.130.13.110 reachable from (gotopaws.me).
+We created two VMs -- a dev VM at 104.130.175.34, reachable from (nsaid.co) and (nsaid.me) and a test vm at IP: 104.130.13.110 reachable from (gotopaws.me).
 
 ## Platform: VM Setup instructions
 
