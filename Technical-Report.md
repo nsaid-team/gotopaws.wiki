@@ -191,6 +191,10 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
   and troubleshoot from there.
 
+- Install the djangorestframework which is used by the api app:
+
+    `sudo pip install djangorestframework`
+
 - Install the mysql-connector-python package from the multiplay repository:
 
     `sudo pip install git+https://github.com/multiplay/mysql-connector-python`  
