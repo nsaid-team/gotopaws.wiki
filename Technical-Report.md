@@ -146,28 +146,28 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
 - Next, download the tools you will need to download, install, and deploy django -- git, pip, and virtualenv. If you're going to be running django under python3 (as we are) you need only install git. The tools can be grabbed from apt-get thus:
 
-      `sudo apt-get -y install git python-pip python-virtualenv`
+      `sudo apt-get -y install git python3-pip`
 
-- Create and activate a python3 virtualenv:
+- point /usr/bin/python at /usr/bin/python3.4
 
-      `virtualenv -p python3 my-venv`  
-      `source my-venv/bin/activate`
-
-  for python 2, provide the -p flag with the path to a python 2 executable.
+      `sudo rm /usr/bin/python`
+      `sudo ln -s /usr/bin/python3.4 /usr/bin/python`
 
 - Install Django pip (adapted from the "Installing an official release with pip" instructions at https://docs.djangoproject.com/en/1.8/topics/install/):
 
       `sudo pip3 install django==1.8.2`
 
-  which will install the django module to ~/.local/lib/python3.4/site-packages/django/. For python 2 use:
-
-  `sudo pip install django==1.8.2`
+  which will install the django module to /usr/local/lib/python3.4/site-packages/django/.
 
 - Verify successful installation by running:
 
     `pip freeze`
 
-  and look for the "Django==1.8.3" package listed.
+  and look for the "Django==1.8.3" package listed. Also, run:
+
+    `sudo find / | grep django`
+
+  and verify it installed to the /usr/local/lib/python3.4/site-packages folder.
 
 - Open port 8000 in the firewall
 
@@ -177,7 +177,7 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
     `django-admin.py startproject gotopaws`
 
-  This will create a new my-venv/gotopaws/ folder containing my-venv/gotopaws/manage.py and a my-venv/gotopaws/gotopaws subfolder. Later on we will use the {settings,urls,wsgi}.py files inside this subfolder.
+  This will create a new /home/nsaid/gotopaws/ folder containing /home/nsaid/gotopaws/manage.py and a /home/nsaid/gotopaws/gotopaws subfolder. Later on we will use the {settings,urls,wsgi}.py files inside this subfolder.
 
 - Start the server by running:
 
@@ -193,19 +193,45 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
 - Install the mysql-connector-python package from the multiplay repository:
 
-    `pip install git+https://github.com/multiplay/mysql-connector-python`  
-    `pip install djutils`  
+    `sudo pip install git+https://github.com/multiplay/mysql-connector-python`  
+    `sudo pip install djutils`  
 
 - Install the mysql service, and activate it. When the start script asks you for a password, use the password that we've been sharing.
+
     `sudo apt-get install mysql-server mysql-client`
+
+  use a blank password for the mysql root user so travis ci will work.
+
     `sudo service mysql start`
 
-- Stuff the password that we've been sharing in to Settings.py in DATABASES.default.PASSWORD
-- start a mysql shell and run "CREATE DATABASE gotopawsdb"
-- Stuff the db name in DATABASES.default.NAME in Setttings.py
-- Settings.py change DATABASES.default.ENGINE to mysql.connector.django
+- BONUS ROUND! install vim
 
-- .frm file will be located at?
+    `sudo apt-get install vim`
+
+  and create a ~/.exrc file with:
+
+    `set expandtab`
+    `set tabstop=4`
+    `set shiftwidth=4`
+
+- 
+
+- Stuff a blank password in settings.py in DATABASES.default.PASSWORD
+- start a mysql shell:
+
+    `mysql -u root`
+
+  and run
+
+    `CREATE DATABASE nsaid;`
+
+- Stuff the db name 'nsaid' in DATABASES.default.NAME in setttings.py
+- Settings.py change DATABASES.default.ENGINE to mysql.connector.django
+- make USER 'root'
+
+- git pull?
+- edit models.py
+
 - python manage.py createsuperuser ?
 
 ### Set up coverage testing in django
