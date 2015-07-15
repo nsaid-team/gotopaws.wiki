@@ -1,7 +1,7 @@
 **Google Form Info:**
 
 
-**Git-Sha Phase 2: **
+**Git-Sha Phase 2:**
 
 **Travis main page:** https://travis-ci.org/nsaid-team/gotopaws
 
