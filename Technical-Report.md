@@ -281,6 +281,31 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
 
   and make the needed updates to Settings.py (add django_nose to INSTALLED_APPS, add "TEST_RUNNER = 'django_nose.NoseTestSuiteRunner'", "NOSE_ARGS = ['--with-coverage','--cover-package=foo,bar',]")
 
+# Future Improvements:
+
+### Support for a Larger Dataset
+
+We will need to have dynamic model pages that can be loaded with any set of information from the database. This also means we will have to expand our database to include information like bios and google map code.
+
+### Backup Pictures
+
+Eventually we will need to store backups of all of our images rather than getting all the images directly from the internet. Those images could be taken down and then we would not be able to retrieve them unless we have backups.
+
+### Ensure Browser Compatibility
+
+Our site needs to be designed so that any browser will view the information properly as well as being viewable on mobile devices.
+
+### Dead Link Checking
+
+Our site needs to have every link function properly.
+
+### Adding More Models
+
+Each City has information on vets, groomers and parks and it may be beneficial to make models for each of these and even have their own pages.
+
+### API Improvements
+
+We could add author authorization so others can improve upon the API. Another improvement would be to allow getting an individual model by ID, currently a user can get an entire list but not an individual. We also can include requests in our API so an authorized user could update the database through our API.
 
 # Post Mortem
 
