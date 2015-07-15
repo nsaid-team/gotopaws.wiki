@@ -21,7 +21,8 @@ icsmith
 MWF after class, TTH afternoon, Saturday mornings, Sunday mornings
 
 **Google Form Info:**
-
+Travis main page
+https://travis-ci.org/nsaid-team/gotopaws
 
 Sam Morris     **EID:**sfmorris  **Github:** sfmorris  **email:**sfmorris@gmail.com
 
