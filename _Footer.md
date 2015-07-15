@@ -1,8 +1,16 @@
 **Google Form Info:**
-Travis main page
-https://travis-ci.org/nsaid-team/gotopaws
 
-http://docs.gotopaws1.apiary.io/#
+Git-Sha Phase 2: 
+
+**Travis main page:** https://travis-ci.org/nsaid-team/gotopaws
+
+**API Call URL:** http://docs.gotopaws1.apiary.io/#
+
+**Website URL:** gotopaws.me
+
+**Github URL:** https://github.com/nsaid-team/gotopaws
+
+**Members Info:**
 
 Sam Morris     **EID:**sfmorris  **Github:** sfmorris  **email:**sfmorris@gmail.com
 
