@@ -234,8 +234,6 @@ Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/p
     `set tabstop=4`
     `set shiftwidth=4`
 
-- 
-
 - Stuff a blank password in settings.py in DATABASES.default.PASSWORD
 - start a mysql shell:
 
