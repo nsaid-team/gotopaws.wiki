@@ -24,6 +24,8 @@ MWF after class, TTH afternoon, Saturday mornings, Sunday mornings
 Travis main page
 https://travis-ci.org/nsaid-team/gotopaws
 
+http://docs.gotopaws1.apiary.io/#
+
 Sam Morris     **EID:**sfmorris  **Github:** sfmorris  **email:**sfmorris@gmail.com
 
 Nelma Perera   **EID:**np8259  **Github:** nelmiux    **email:**npererar@utexas.edu
