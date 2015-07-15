@@ -43,6 +43,12 @@ http://private-300ca-nsaid.apiary-mock.com/cities/
 
 Returns a json object including a list of city dictionaries, including the name, state, country, shelters, pets, and vet_url key/value pairs.
 
+Our API Documentation is below:
+
+API Documentation: http://docs.gotopaws1.apiary.io/#
+
+API Blueprint Editor: https://app.apiary.io/gotopaws1/editor
+
 ## Design: DB Models
 
 Our database models can be viewed in UML form at the (https://github.com/nsaid-team/gotopaws/blob/dev-branch/UML.pdf) location.
