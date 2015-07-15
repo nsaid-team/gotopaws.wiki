@@ -13,3 +13,5 @@ Monday 7/6/15 4 of us 3pm-1am
 Tuesday 7/7/15 4 to 5 of us from 10am-10pm
 
 ~204 logged
+
+Phase 2: Guessed 60 hours Total 53
