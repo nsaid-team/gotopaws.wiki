@@ -143,7 +143,7 @@ https://github.com/nsaid-team/gotopaws/wiki
 
 We created two VMs -- a dev VM at 104.130.175.34, reachable from (nsaid.co) and (nsaid.me) and a test vm at IP: 104.130.13.110 reachable from (gotopaws.me).
 
-## Platform: VM Setup instructions
+## Platform: VM Setup Instructions
 
 Adapted from http://everett-toews.github.io/rackspace-developer-doubleplusgood/presentation/#/
 
