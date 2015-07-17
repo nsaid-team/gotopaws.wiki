@@ -3,12 +3,12 @@ Welcome to the gotopaws wiki!
 # VMs
 
 ### Dev VM
-IP: 104.130.175.34  
+IP: 104.130.13.110  
 URL: nsaid.co, nsaid.me  
 BRANCH: dev-branch  
 
 ### Test VM
-IP: 104.130.13.110  
+IP: 104.130.175.34  
 URL: gotopaws.me  
 BRANCH: master  
 
