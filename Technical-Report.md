@@ -131,6 +131,28 @@ Whenever a user goes to a URL, either from a link from an html page or from typi
 ## Design: JavaScript
 We are using AngularJS to serve dynamic content to our front end. After numerous attempts at getting it working in phase 1, it is currently not stuffing json objects in to the html pages. We are using the {% verbatim %} {% endverbatim %} tags to prevent django from running our AngularJS expressions as its own. jQuery is also included with Bootstrap, but we aren't using it. Django and AngularJS use {{ and }} as tags to denote their expressions in an html file and in order to prevent this, we changed our AngularJS files to use [[ and ]] as the tags.
 
+
+# Search Capability
+
+Our website has a search function implemented with Elasticsearch and ElasticUtils. Elasticsearch is an open source search engine that can be found at https://www.elastic.co/products/elasticsearch. ElasticUtils is a python library that allows for an easier integration of Elasticsearch in our site. ElasticUtils even includes code for implementing Elasticsearches with Django and can be found at https://elasticutils.readthedocs.org/en/latest/index.html. 
+
+To enable searching on our site, the following command has to be run in the /elasticsearch-1.7.0/bin/ directory of our server.
+
+`./elasticsearch`
+
+## Search Functionality
+
+Our search function takes in one or more keywords and returns a list of links to the pages that contain those words. Pages are listed by relevance, in that a page that contains multiple keywords will be places higher than a page that contains just one keyword. Keywords that appear in the text of the pages in the search results are bolded. If the keywords are in the page names then they are in italics. 
+
+
+## Installation
+
+To install Elasticsearch we used the instructions on https://www.elastic.co/guide/en/elasticsearch/reference/1.7/_installation.html. 
+
+Elasticsearch requires at least Java 7 which we downloaded and installed from http://docs.oracle.com/javase/8/docs/technotes/guides/install/install_overview.html. 
+
+ElasticUtils requires python 2.6, 2.7, 3.3 or 3.4 and at least Elasiticsearch 1.0.
+
 # Tests
 
 Our unit tests have 4 categories: pet tests, shelter tests, city tests, and api tests. Pet tests create an object and then assert that the values created are equivalent. Shelters and cities do the same, but with their own fields. API tests make api calls, and test for (application/json) response codes. For the pet, shelter, and city tests we test empty values as well as very large values to make sure our database can handle a variety of input.
