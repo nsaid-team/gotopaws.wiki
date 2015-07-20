@@ -146,7 +146,7 @@ To enable searching on our site, the following command has to be run in the /ela
 
 ## Search Functionality
 
-Our search function takes in one or more keywords and returns a list of links to the pages that contain those words. Pages are listed by relevance, in that a page that contains multiple keywords will be places higher than a page that contains just one keyword. Keywords that appear in the text of the pages in the search results are bolded. If the keywords are in the page names then they are in italics. 
+Each page has a navigation bar with a search field in it. Our search function takes in one or more keywords and returns a list of links to the pages that contain those words. Pages are listed by relevance, in that a page that contains multiple keywords will be places higher than a page that contains just one keyword. Keywords that appear in the text of the pages in the search results are bolded. If the keywords are in the page names then they are in italics.
 
 
 ## Installation
