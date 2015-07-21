@@ -18,8 +18,8 @@ Example call:
 
 Example output:
 
-  `{
-    "@encoding": "iso-8859-1",
+  `{  
+    "@encoding": "iso-8859-1",  
     "@version": "1.0",
     "petfinder": {
         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
