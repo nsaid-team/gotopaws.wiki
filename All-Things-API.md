@@ -18,22 +18,14 @@ Example call:
 
 Example output:
 
-`{
-
+  `{
     "@encoding": "iso-8859-1",
-
     "@version": "1.0",
-
     "petfinder": {
-
         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
-
         "shelter": {
-
             "country": {
-
                 "$t": "US"
-
             },
             "longitude": {
                 "$t": "-97.7428"
@@ -84,7 +76,7 @@ Example output:
         },
         "@xsi:noNamespaceSchemaLocation": "http://api.petfinder.com/schemas/0.9/petfinder.xsd"
     }
-}`
+  }`
 
 
 
