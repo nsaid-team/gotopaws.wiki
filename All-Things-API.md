@@ -19,7 +19,6 @@ Example call:
 Example output:
 
     `{
-
     "@encoding": "iso-8859-1",
     "@version": "1.0",
     "petfinder": {
