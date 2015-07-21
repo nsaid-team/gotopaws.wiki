@@ -59,7 +59,7 @@ The data models used for this project are Pets, Shelters, and Models.
 
 Pets represents a table containing:
 
-- petsid, a primary key, a max length 300 CharField django.db.models.Model object
+- pet_id, a primary key, a max length 300 CharField django.db.models.Model object
 - pet_name, a max length 300 CharField django.db.models.Model object
 - pet_age, a max length 50 CharField django.db.models.Model object
 - pet_sex, a max length 50 CharField django.db.models.Model object
@@ -67,11 +67,14 @@ Pets represents a table containing:
 - pet_breed, a max length 200 CharField django.db.models.Model object
 - pet_shelter, a max length 300 CharField django.db.models.Model object
 - pet_city, a foreign key for the Cities table, a max length 300 CharField django.db.models.Model object
-- pic_pic_url, a max length 1000 CharField django.db.models.Model object
-- pic_pic_large, a max length 1000 CharField django.db.models.Model object
-- pic_url, a max length 1000 CharField django.db.models.Model object
-- pic_shelter_url, a max length 1000 CharField django.db.models.Model object
-- pic_city_url, a max length 1000 CharField django.db.models.Model object
+- pet_city_urlized, a max length 100 CharField django.db.models.Model object
+- pet_state, a max length 50 CharField django.db.models.Model object
+- pet_pic_url, a max length 1000 CharField django.db.models.Model object
+- pet_pic_large, a max length 1000 CharField django.db.models.Model object
+- pet_url, a max length 1000 CharField django.db.models.Model object
+- pet_shelter_url, a max length 1000 CharField django.db.models.Model object
+- pet_city_url, a max length 1000 CharField django.db.models.Model object
+- pet_shelter_name, a max length 300 CharField django.db.models.Model object
 
 Shelters represents a table containing:
 
@@ -79,16 +82,21 @@ Shelters represents a table containing:
 - shelter_name, a max length 300 CharField django.db.models.Model object
 - shelter_address, a max length 1000 CharField django.db.models.Model object
 - shelter_city, a foreign key for the Cities table, a max length 300 CharField django.db.models.Model object
+- shelter_city_urlized, a max length 100 CharField django.db.models.Model object
 - shelter_state, a max length 50 CharField django.db.models.Model object
+- shelter_latitude, a max length 50 CharField django.db.models.Model object
+- shelter_longitude, a max length 50 CharField django.db.models.Model object
 - shelter_phone, a max length 50 CharField django.db.models.Model object
 - shelter_email = a max length 200 CharField django.db.models.Model object
 - shelter_hours = a max length 200 CharField django.db.models.Model object
 - shelter_pic = a max length 1000 CharField django.db.models.Model object
 - shelter_url = a max length 1000 CharField django.db.models.Model object
 - shelter_city_url = a max length 1000 CharField django.db.models.Model object
+- shelter_blurb = a max length 1000 CharField django.db.models.Model object
 
 Cities represents a table containing:
 
+- city_urlized, a max length 300 CharField django.db.models.Model object
 - city_name, part of a composite primary key, a max length 300 CharField django.db.models.Model object
 - city_state, part of a composite primary key, a max length 50 CharField django.db.models.Model object
 - city_country, a max length 200 CharField django.db.models.Model object
@@ -100,6 +108,7 @@ Cities represents a table containing:
 - city_park_pic, a max length 1000 CharField django.db.models.Model object
 - city_groomer_pic, a max length 1000 CharField django.db.models.Model object
 - city_url, a max length 1000 CharField django.db.models.Model object
+- city_blurb, a max length 1000 CharField django.db.models.Model object
 
 TODO: the cities have yet-to-be-implemented lists of vets, dog parks, and groomers. Proof of concept data for these fields has been gathered from api.yelp.com and is currently in github at (https://github.com/nsaid-team/gotopaws/blob/dev-branch/scratch/sfmorris/city_dataset.json).
 
