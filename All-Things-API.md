@@ -13,18 +13,27 @@ Responses are available in XML (by default) and JSON, which we used (specified u
   - pet.get
 
 Example call:
+
   `http://api.petfinder.com/shelter.get?key=2933122e170793b4d4b60358e67ecb65&id=TX1148&format=json`
 
 Example output:
 
 `{
+
     "@encoding": "iso-8859-1",
+
     "@version": "1.0",
+
     "petfinder": {
+
         "@xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+
         "shelter": {
+
             "country": {
+
                 "$t": "US"
+
             },
             "longitude": {
                 "$t": "-97.7428"
