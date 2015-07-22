@@ -78,11 +78,9 @@ Example output:
     }
     }`
 
-
-
 ##Yelp
 
-https://www.yelp.com/developers/documentation/v2/overview
+The yelp api documentation is available at (https://www.yelp.com/developers/documentation/v2/overview)
 
 Consumer Key    KUvBeJ9O5nV23Bg5lBGLUA
 Consumer Secret     K-xQZ9Y8moKw1C71Qsn61MaM0t0
@@ -93,7 +91,28 @@ API v1.0 (deprecated)
 YWSID
 Key     Y8oEk4_tEQD_vJIEgXj3Gg
 
-I wasn't able to grab these with just a rest call in a browser on account of oauth, so I created a short python script, dataset_creator.py, to rely on python modules to do it for me.
+We weren't able to grab these with just a rest call in a browser on account of oauth, so we created a short python script, dataset_creator.py, to rely on python modules to do it for us.
+
+## Google Search API
+
+We used calls to (http://ajax.googleapis.com/ajax/services/search/web) to grab the external urls for shelters, since they were unavailable via the yelp api.
+
+## Scraping strategy
+
+Our strategy for scraping APIs was to iterate over a static list of 5 cities, and use the Petfinder API to find several shelters per city. We would then grab several attributes from our petfinder request, and use the attributes of that request to further query the google api for a link to the shelter website, and query the yelp api for a short blurb describing the shelter. Then we wrote the final shelter objects to nsaid/fixtures/shelters_fixture.json.
+
+Once we had a fixture file for our shelters, we parsed it, and iterated over the shelters, running a series of shelter.getPets calls to grab up to 10 pets per shelter. We created json objects out of the pets and dumped them to nsaid/fixtures/shelters_fixture.json with the appropriate fixture heading (https://docs.djangoproject.com/en/1.8/howto/initial-data/).
+
+Finally, we created a city fixture file by iterating over the city list, and running a series of yelp queries to grab the top rated veterinarians, pet groomers, and dog parks in each city.
+
+Each call also required that we use python replaces to sanitize the json of unicode characters so the charsets would play nicely with mysql, and to trim extra newlines so when the frontend of our site eventually displayed the objects they were formatted nicely.
+
+Once we had fixture files, we were able to completely drop all tables, recreate them, and reload all of our json-backed records with the following commands:
+
+     `python manage.py sqlclear nsaid | python manage.py dbshell ; python manage.py sql nsaid | python manage.py dbshell`
+     `python ~/gotopaws/manage.py loaddata ~/gotopaws/nsaid/fixtures/{cities,shelters,pets}_fixture.json`
+
+It was handy!
 
 **GotoPaws**
 
