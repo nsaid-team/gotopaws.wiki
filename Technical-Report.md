@@ -470,6 +470,19 @@ Each City has information on vets, groomers and parks and it may be beneficial t
 
 We could add author authorization so others can improve upon the API. Another improvement would be to allow getting an individual model by ID, currently a user can get an entire list but not an individual. We also can include requests in our API so an authorized user could update the database through our API.
 
+### Design
+
+Each model is made of a header, a small descriptions and a table. The table is real time searchable and sortable in all major fields except for images. 
+
+The page External API was made based on Hat Fancy's API. This page provides the visitor an option to  adopt his favorite Dota 2 hero's imaginary companion. The table consists of 4 columns where each hero is linked to a corresponding item and item set. We added an extra column consisting of a “companion” which is based on our database of pets.  Our visitor is able to click on his desired pet and find its location and information.
+
+The “column” css tag provided by Bootstrap was of great help when aligning elements on the page. Also, text-boxes and text styles were used consistently in order to make our programs readable. One main design choice for our pets was the use of thumbnails or picture galleries in order to show our pets in a standard and clean way. 
+
+Our .css files maintain standard sizes of  the text or images are been edited throughout the website.
+
+Using large, high resolution images for our background made our site more eye catching; however, it made it harder to find a readable font and text style. 
+
+
 # Post Mortem
 
 ## Post Mortem: Team Workflow
